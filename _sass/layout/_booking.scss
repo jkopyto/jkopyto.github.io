@@ -13,6 +13,12 @@
     padding: 2rem;
     border-radius: 12px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    // Height of the loaded twojpsycholog.pl calendar, so the page doesn't jump when it appears (CLS).
+    // Re-measure if the calendar changes. umow-sie.md drops it when the calendar's script fails to load.
+    min-height: 1250px;
+    @media (min-width: 992px) {
+      min-height: 864px;
+    }
   }
 }
 
@@ -144,6 +150,20 @@
         transform: translateY(-2px);
       }
     }
+  }
+}
+
+// Buttons under the H1 of the service pages (_includes/location-line.html): brand colour instead of Bootstrap blue
+.service-top-cta .btn-outline-primary {
+  border-color: $primary;
+  color: $primary;
+
+  &:hover,
+  &:focus,
+  &:not(:disabled):not(.disabled):active {
+    background: $primary;
+    border-color: $primary;
+    color: $white;
   }
 }
 

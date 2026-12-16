@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-10-08
+last_modified: 2026-12-16
 title: "EEG-Biofeedback Wrocław – trening pracy mózgu"
 layout: page
 description: "EEG-Biofeedback we Wrocławiu: bezbolesny, nieinwazyjny trening pracy mózgu dla dzieci i dorosłych. Wsparcie koncentracji, uwagi i redukcji stresu."
@@ -27,5 +27,7 @@ svc_type: "Neurofeedback"
 - Trudności w nauce i dysleksji
 - Przewlekłego stresu i napięcia
 - Poprawy funkcji poznawczych u dorosłych (pamięć, kreatywność) 
+
+Nie wiesz, skąd biorą się trudności z koncentracją lub nauką? Dobrym pierwszym krokiem jest [diagnoza](/uslugi/diagnoza).
 
 {% include service-cta.html %}

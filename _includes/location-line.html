@@ -1,1 +1,8 @@
+{%- comment -%} Under the H1 of every /uslugi/* page: address, then booking buttons visible on the first mobile screen.
+  Pages with `booking_email:` in front matter (booked by email only) get an email button instead of /umow-sie. {%- endcomment -%}
 <p class="text-muted">Gabinet: {{ site.contact.address1 | strip }}, {{ site.contact.address2 }} · konsultacje także online</p>
+<p class="service-top-cta mb-4">
+  {% if page.booking_email %}<a class="btn btn-primary mb-2" href="mailto:{{ page.booking_email }}">Napisz e-mail</a>
+  {% else %}<a class="btn btn-primary mb-2" href="/umow-sie">Umów wizytę</a>
+  {% endif %}<a class="btn btn-outline-primary mb-2 ml-2" href="tel:{{ site.contact.phone.val }}">Zadzwoń</a>
+</p>

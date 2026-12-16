@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-10-08
+last_modified: 2026-12-16
 title: "Psycholog dziecięcy, pedagog i logopeda Wrocław"
 layout: page
 description: "Psycholog dziecięcy, pedagog i logopeda we Wrocławiu: konsultacje, terapia logopedyczna, Kids' Skills, trening funkcji poznawczych, Metoda Krakowska."
@@ -23,7 +23,7 @@ Każde dziecko ma w sobie niezwykły potencjał. Czasem potrzebuje tylko odpowie
 W ramach tej ścieżki oferujemy
 
 ### Konsultacja psychologiczna
-To pierwsze, kluczowe spotkanie, jeśli niepokoi Cię zachowanie Twojego dziecka, jego świat emocji lub relacje z innymi. W bezpiecznej atmosferze, często **poprzez obserwację w trakcie zabawy**, specjalista stara się zrozumieć źródło trudności. Czy to wybuchy złości, lęki, wycofanie, czy problemy w grupie rówieśniczej – celem konsultacji jest **diagnoza problemu i wspólne stworzenie planu działania**, który będzie najlepszym wsparciem dla Twojej pociechy.
+To pierwsze, kluczowe spotkanie, jeśli niepokoi Cię zachowanie Twojego dziecka, jego świat emocji lub relacje z innymi. W bezpiecznej atmosferze, często **poprzez obserwację w trakcie zabawy**, specjalista stara się zrozumieć źródło trudności. Czy to wybuchy złości, lęki, wycofanie, czy problemy w grupie rówieśniczej – celem konsultacji jest **diagnoza problemu i wspólne stworzenie planu działania**, który będzie najlepszym wsparciem dla Twojej pociechy. Jeśli potrzebne jest dokładniejsze badanie, kolejnym krokiem może być [diagnoza psychologiczna, pedagogiczna lub logopedyczna](/uslugi/diagnoza).
 
 ---
 
@@ -48,7 +48,7 @@ To innowacyjne i pełne optymizmu podejście, które zamienia problemy w umieję
 ---
 
 ### Trening funkcji poznawczych
-Jeśli masz wrażenie, że Twoje dziecko potrzebuje ciągłych korepetycji, a mimo to nauka idzie mu z trudem, rozwiązaniem może być trening funkcji poznawczych. To fundamentalne wsparcie, które **uczy, jak się uczyć**. Podczas zajęć w formie gier i interaktywnych ćwiczeń wzmacniamy **pamięć, koncentrację, uwagę i logiczne myślenie** – czyli narzędzia niezbędne do efektywnej nauki. Dzięki treningowi dziecko lepiej organizuje swoją pracę, łatwiej radzi sobie z zadaniami wymagającymi skupienia i zyskuje intelektualną pewność siebie.
+Jeśli masz wrażenie, że Twoje dziecko potrzebuje ciągłych korepetycji, a mimo to nauka idzie mu z trudem, rozwiązaniem może być trening funkcji poznawczych. To fundamentalne wsparcie, które **uczy, jak się uczyć**. Podczas zajęć w formie gier i interaktywnych ćwiczeń wzmacniamy **pamięć, koncentrację, uwagę i logiczne myślenie** – czyli narzędzia niezbędne do efektywnej nauki. Dzięki treningowi dziecko lepiej organizuje swoją pracę, łatwiej radzi sobie z zadaniami wymagającymi skupienia i zyskuje intelektualną pewność siebie. Koncentrację można ćwiczyć także podczas [treningu EEG-Biofeedback](/uslugi/biofeedback).
 
 ---
 

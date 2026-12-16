@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-10-08
+last_modified: 2026-12-16
 title: "Psychoterapia i wsparcie dorosłych Wrocław i online"
 layout: page
 description: "Psychoterapia dorosłych we Wrocławiu i online w nurcie CBT: lęk, depresja, stres, wypalenie, trudności w relacjach. Konsultacja, terapia traumy, trening."
@@ -35,7 +35,7 @@ Terapia skierowana do osób, które doświadczyły wypadku, przemocy, nagłej st
 ---
 
 ### Trening funkcji poznawczych
-Czujesz, że trudniej Ci się skoncentrować, masz "mgłę mózgową", a Twoja pamięć nie jest już tak sprawna jak kiedyś? Trening funkcji poznawczych to **"siłownia dla umysłu"** skrojona na miarę potrzeb osoby dorosłej. To cykl indywidualnych spotkań z wykorzystaniem specjalistycznych ćwiczeń, które mają na celu usprawnienie takich obszarów jak: **uwaga, pamięć robocza, planowanie i organizacja czy szybkość myślenia**. Jest to skuteczne wsparcie dla osób doświadczających spadku formy intelektualnej, wracających do zdrowia po chorobie czy chcących poprawić swoją wydajność w pracy zawodowej.
+Czujesz, że trudniej Ci się skoncentrować, masz "mgłę mózgową", a Twoja pamięć nie jest już tak sprawna jak kiedyś? Trening funkcji poznawczych to **"siłownia dla umysłu"** skrojona na miarę potrzeb osoby dorosłej. To cykl indywidualnych spotkań z wykorzystaniem specjalistycznych ćwiczeń, które mają na celu usprawnienie takich obszarów jak: **uwaga, pamięć robocza, planowanie i organizacja czy szybkość myślenia**. Jest to skuteczne wsparcie dla osób doświadczających spadku formy intelektualnej, wracających do zdrowia po chorobie czy chcących poprawić swoją wydajność w pracy zawodowej. Dorosłym proponujemy także [trening EEG-Biofeedback](/uslugi/biofeedback).
 
 ---
 

@@ -251,4 +251,5 @@ permalink: /umow-sie
   </div>
 </section>
 
-<script defer src="https://twojpsycholog.pl/static/widget/static/js/twoj-psycholog-widget.js"></script>
+<script defer src="https://twojpsycholog.pl/static/widget/static/js/twoj-psycholog-widget.js"
+  onerror="document.querySelector('.widget-container').style.minHeight = 0"></script>

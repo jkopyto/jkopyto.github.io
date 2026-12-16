@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-10-08
+last_modified: 2026-12-16
 title: "Diagnoza psychologiczna dzieci i dorosłych Wrocław"
 layout: page
 description: "Diagnoza psychologiczna, pedagogiczna, logopedyczna i ADHD (test Conners-3) we Wrocławiu. Rzetelne badanie i konkretne zalecenia. Umów się w EVEMED."
@@ -40,11 +40,11 @@ Mowa to fundament komunikacji, relacji i pewności siebie. Jeśli rozwój mowy T
 ---
 
 ### Diagnoza ADHD u dzieci i młodzieży
-Diagnoza w kierunku ADHD to **wielowymiarowy proces, który pozwala zrozumieć, czy za tymi zachowaniami kryje się zespół nadpobudliwości psychoruchowej z deficytem uwagi**. Diagnoza w EVEMED opiera się na **szczegółowej ocenie funkcjonowania dziecka w różnych obszarach życia**. Specjalista przeprowadza wnikliwy wywiad z rodzicami, analizuje informacje ze szkoły i co najważniejsze – wykorzystuje **standaryzowane, uznane na całym świecie narzędzia diagnostyczne, jakim jest test Conners-3**. Pozwala to odróżnić ADHD od innych trudności rozwojowych czy emocjonalnych. Wynik badania to nie wyrok, a mapa drogowa do przygotowania skutecznego planu wsparcia, który przyniesie ulgę zarówno dziecku, jak i całej rodzinie.
+Diagnoza w kierunku ADHD to **wielowymiarowy proces, który pozwala zrozumieć, czy za tymi zachowaniami kryje się zespół nadpobudliwości psychoruchowej z deficytem uwagi**. Diagnoza w EVEMED opiera się na **szczegółowej ocenie funkcjonowania dziecka w różnych obszarach życia**. Specjalista przeprowadza wnikliwy wywiad z rodzicami, analizuje informacje ze szkoły i co najważniejsze – wykorzystuje **standaryzowane, uznane na całym świecie narzędzia diagnostyczne, jakim jest test Conners-3**. Pozwala to odróżnić ADHD od innych trudności rozwojowych czy emocjonalnych. Wynik badania to nie wyrok, a mapa drogowa do przygotowania skutecznego planu wsparcia, który przyniesie ulgę zarówno dziecku, jak i całej rodzinie. Jedną z form wsparcia koncentracji jest [trening EEG-Biofeedback](/uslugi/biofeedback).
 
 ---
 
 ### Diagnoza funkcji poznawczych
-Pamięć, uwaga, koncentracja, szybkość myślenia – to **narzędzia naszego umysłu**, z których korzystamy każdego dnia. Gdy któreś z nich nie działa w pełni sprawnie, codzienne zadania, a zwłaszcza nauka, mogą stać się ogromnym wyzwaniem. Diagnoza funkcji poznawczych to **specjalistyczny "przegląd" tych fundamentalnych umiejętności**. Podczas badania, dostosowanego do wieku pacjenta, psycholog stosuje serię testów i zadań, które pozwalają precyzyjnie ocenić, jak działają poszczególne funkcje poznawcze. Dowiadujemy się, które z nich są mocną stroną, a które wymagają wzmocnienia. To badanie jest kluczowe, gdy obserwujemy **problemy z koncentracją, zapamiętywaniem materiału czy organizacją pracy**. Wyniki stanowią solidną podstawę do zaplanowania skutecznego **treningu funkcji poznawczych** lub wdrożenia innych form wsparcia, które realnie poprawią komfort nauki i codziennego funkcjonowania.
+Pamięć, uwaga, koncentracja, szybkość myślenia – to **narzędzia naszego umysłu**, z których korzystamy każdego dnia. Gdy któreś z nich nie działa w pełni sprawnie, codzienne zadania, a zwłaszcza nauka, mogą stać się ogromnym wyzwaniem. Diagnoza funkcji poznawczych to **specjalistyczny "przegląd" tych fundamentalnych umiejętności**. Podczas badania, dostosowanego do wieku pacjenta, psycholog stosuje serię testów i zadań, które pozwalają precyzyjnie ocenić, jak działają poszczególne funkcje poznawcze. Dowiadujemy się, które z nich są mocną stroną, a które wymagają wzmocnienia. To badanie jest kluczowe, gdy obserwujemy **problemy z koncentracją, zapamiętywaniem materiału czy organizacją pracy**. Wyniki stanowią solidną podstawę do zaplanowania skutecznego **treningu funkcji poznawczych** lub wdrożenia innych form wsparcia, które realnie poprawią komfort nauki i codziennego funkcjonowania. Trening prowadzimy [dla dzieci i młodzieży](/uslugi/rozwoj-dziecka-i-edukacja) oraz [dla dorosłych](/uslugi/wsparcie-doroslych).
 
 {% include service-cta.html %}

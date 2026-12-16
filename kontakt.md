@@ -13,17 +13,16 @@ permalink: /kontakt
 
 <section class="contact-info-section py-5">
   <div class="container">
-    <div class="row" itemscope itemtype="https://schema.org/MedicalBusiness" itemid="{{ site.url }}/#clinic">
+    <div class="row">
       <a href="{{ site.google.maps.url }}" target="_blank" class="col-lg-4 col-md-6 mb-4">
-        <div class="contact-info-card text-center" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+        <div class="contact-info-card text-center">
           <div class="contact-icon mb-3">
             <i class="fas fa-map-marker-alt fa-3x text-primary"></i>
           </div>
           <h4>Adres</h4>
           <p class="text-muted">
-            <span itemprop="streetAddress">{{ site.contact.address1 }}</span><br>
-            <span itemprop="postalCode">{{ site.contact.address2 }}</span><br>
-            <span itemprop="addressLocality">{{ site.contact.address3 }}</span><br>
+            {{ site.contact.address1 }}<br>
+            {{ site.contact.address2 }}<br>
             Polska
           </p>
         </div>
@@ -34,7 +33,7 @@ permalink: /kontakt
             <i class="fas fa-phone fa-3x text-primary"></i>
           </div>
           <h4>Telefon</h4>
-          <p class="text-muted" itemprop="telephone">
+          <p class="text-muted">
            {{ site.contact.phone.formatted }}<br>
           </p>
         </div>
@@ -45,7 +44,7 @@ permalink: /kontakt
             <i class="fas fa-envelope fa-3x text-primary"></i>
           </div>
           <h4>Email</h4>
-          <p class="text-muted" itemprop="email">
+          <p class="text-muted">
             {{ site.contact.email }}<br>
           </p>
         </div>
