@@ -137,7 +137,7 @@ permalink: /kontakt
           <div class="row">
             <div class="col-md-6">
               <div class="form-group">
-                <input name="name" class="form-control" id="name" type="text"
+                <input name="name" class="form-control" aria-label="Imię i nazwisko" id="name" type="text"
                   placeholder="Imię i nazwisko*"
                   required="required" data-validation-required-message="Proszę podać imię i nazwisko.">
                 <p class="help-block text-danger"></p>
@@ -146,20 +146,20 @@ permalink: /kontakt
                 <input name="username" class="form-control" id="username" type="text" tabindex="-1" autocomplete="off">
               </div>
               <div class="form-group">
-                <input name="_replyto" class="form-control" id="email" type="email"
+                <input name="_replyto" class="form-control" aria-label="Email" id="email" type="email"
                   placeholder="Email*"
                   required="required" data-validation-required-message="Proszę podać adres email.">
                 <p class="help-block text-danger"></p>
               </div>
               <div class="form-group">
-                <input name="phone" class="form-control" id="phone" type="tel"
+                <input name="phone" class="form-control" aria-label="Numer telefonu" id="phone" type="tel"
                   placeholder="Numer telefonu">
                 <p class="help-block text-danger"></p>
               </div>
             </div>
             <div class="col-md-6">
               <div class="form-group">
-                <textarea name="message" class="form-control" id="message" rows="7"
+                <textarea name="message" class="form-control" aria-label="Wiadomość" id="message" rows="7"
                   placeholder="Wiadomość*"
                   required="required" data-validation-required-message="Proszę wpisać wiadomość."></textarea>
                 <p class="help-block text-danger"></p>
@@ -173,11 +173,9 @@ permalink: /kontakt
                 type="submit">Wyślij wiadomość</button>
             </div>
             <input type="text" name="_gotcha" style="display:none">
-            <input type="hidden" name="_next" value="/contact/?success=true" />
           </div>
         </form>
       </div>
     </div>
   </div>
 </section>
-<script src="/assets/js/contact_me.js"></script>

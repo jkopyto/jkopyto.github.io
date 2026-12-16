@@ -61,5 +61,10 @@ permalink: /cennik
       {% if section.link %}<a class="cennik-link" href="{{ section.link.url }}">&rarr; {{ section.link.text }}</a>{% endif %}
     </section>
     {% endfor %}
+
+    <div class="text-center mt-5">
+      <a class="btn btn-primary btn-lg" href="/umow-sie">Umów wizytę</a>
+      <p class="mt-3 mb-0">lub zadzwoń: <a href="tel:{{ site.contact.phone.val }}">{{ site.contact.phone.formatted }}</a></p>
+    </div>
   </div>
 </div>
